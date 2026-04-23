@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>AhLing Luncheon Meat - AMK Hub</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div id="game">
+  <img
+    id="logo"
+    src="https://assets.codepen.io/17136229/AhLing%20Logo.png"
+    alt="Ah Ling Logo"
+  />
+
+  <div id="hud">
+    <div id="scoreBoard">SCORE: <span id="score">0</span></div>
+    <div id="timeBoard">TIME: <span id="time">30</span></div>
+  </div>
+
+  <div id="startScreen">
+    <div class="start-card">
+      <h1>CATCH AHLING!</h1>
+      <p>Move the basket and catch as many items as you can before time runs out.</p>
+      <button id="startBtn">START GAME</button>
+    </div>
+  </div>
+
+  <div id="startCountdown" class="overlay-text hidden">3</div>
+
+  <div id="finalCountdown" class="final-countdown hidden">
+    <div class="countdown-burst"></div>
+    <img id="finalCountdownImg" src="" alt="Countdown" />
+  </div>
+
+  <div id="rushText" class="rush-text hidden">RUSH MODE!</div>
+
+  <div id="confettiLayer" class="hidden"></div>
+
+  <div id="gameOver" class="hidden">
+    <div class="game-over-card" id="shareCard">
+      <h1>TIME'S UP!</h1>
+      <p class="sub">YOUR SCORE</p>
+      <div id="finalScore">0</div>
+
+      <div class="action-row">
+        <button id="restartBtn">PLAY AGAIN</button>
+        <button id="shareBtn">SHARE STORY</button>
+      </div>
+
+      <div id="shareHint">
+        Share your score on Instagram Story, tag @ahlingofficial and stand a chance to win a carton of AhLing Ham Luncheon Meat!
+      </div>
+    </div>
+  </div>
+
+  <div id="touchZone"></div>
+
+  <img
+    id="basket"
+    src="https://assets.codepen.io/17136229/Basket.png?v=3"
+    alt="Basket"
+  />
+</div>
+    <script src='https://html2canvas.hertzen.com/dist/html2canvas.min.js'></script><script  src="./script.js"></script>
+
+  </body>
+  
+</html>
